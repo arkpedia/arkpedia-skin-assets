@@ -168,5 +168,29 @@
     "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-11-27-15-06-12-14016618/skinpack_char_188_helage.dat",
     "sha256": "92f20a14c7ef94a4660074cf8f1c532bcc4ed89c3fb0391119e9a21555d9b479",
     "importer": "official-cn-client-sprites"
+  },
+  "five-star-skins/Renature - Base.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/74bff017962d60be0f711dae8bd97b2e14fbd807/skin/char_4241_renatu_1b.png",
+    "sha256": "c8f7f3fb34d26f4f484e1d4f2a0b7ad773443865f3320003c30ecb66ef84e354"
+  },
+  "five-star-skins/Renature - Elite 2.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/74bff017962d60be0f711dae8bd97b2e14fbd807/skin/char_4241_renatu_2b.png",
+    "sha256": "646332e4c9b13a9fb69d986c0c83e5048822399846f00c13fbaf97f49b2fd429"
+  },
+  "five-star-skins/Roland - Base.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/74bff017962d60be0f711dae8bd97b2e14fbd807/skin/char_4240_roland_1b.png",
+    "sha256": "d71e216f2cfada49abc2b19f3d6db71a26a1aa484469ece665ed9d7c50a71c1c"
+  },
+  "five-star-skins/Roland - Elite 2.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/74bff017962d60be0f711dae8bd97b2e14fbd807/skin/char_4240_roland_2b.png",
+    "sha256": "1b8aa1ce899e7b5dc240546a606cba1fcf9c849f71061cd18c9cca1bb6d68ef0"
+  },
+  "six-star-skins/Morpheus - Base.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/74bff017962d60be0f711dae8bd97b2e14fbd807/skin/char_4152_morphs_1b.png",
+    "sha256": "45d74ec3fbf5afaecc789e9e2e7666d80e85f135f4c86e8fa22fd79687d61f8e"
+  },
+  "six-star-skins/Morpheus - Elite 2.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/74bff017962d60be0f711dae8bd97b2e14fbd807/skin/char_4152_morphs_2b.png",
+    "sha256": "4d8f0aa31cdabf71cc9c39d82fd4e6dfc5797b114727164ad75c016a287c6bab"
   }
 }
