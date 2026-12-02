@@ -158,5 +158,15 @@
   "five-star-skins/Wulfenite - Bouncing Rhythms.webp": {
     "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/e03bf6e75142ef9a45df5c9742c8a037c465d6e7/skin/char_4171_wulfen_marthe%2314b.png",
     "sha256": "40918208f89ed8bf5d9d8e6557ff0c63b1c8fdd475caa9ae777815e0edd68504"
+  },
+  "five-star-skins/Kichisei - 幻梦奇境.webp": {
+    "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-11-27-15-06-12-14016618/skinpack_char_4203_kichi.dat",
+    "sha256": "a16e80c21309ea0143aaa685f482c48fa5457ec144697f9d303f4b64aa283c55",
+    "importer": "official-cn-client-sprites"
+  },
+  "six-star-skins/Hellagur - 严霜之下.webp": {
+    "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-11-27-15-06-12-14016618/skinpack_char_188_helage.dat",
+    "sha256": "92f20a14c7ef94a4660074cf8f1c532bcc4ed89c3fb0391119e9a21555d9b479",
+    "importer": "official-cn-client-sprites"
   }
 }
