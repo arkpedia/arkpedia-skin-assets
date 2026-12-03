@@ -28,12 +28,12 @@ jobs:
           echo "sha=$latest" >> "$GITHUB_OUTPUT"
           if [ "$latest" = "$current" ]; then echo "changed=false" >> "$GITHUB_OUTPUT"; else echo "changed=true" >> "$GITHUB_OUTPUT"; fi
 
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         if: steps.upstream.outputs.changed == 'true'
         with:
           fetch-depth: 1
 
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         if: steps.upstream.outputs.changed == 'true'
         with:
           repository: yuanyan3060/ArknightsGameResource
@@ -41,17 +41,22 @@ jobs:
           path: upstream
           filter: blob:none
           sparse-checkout: skin
+          persist-credentials: false
 
-      - uses: actions/setup-python@v7
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         if: steps.upstream.outputs.changed == 'true'
         with:
           python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
 
       - name: Build originals and variants
         if: steps.upstream.outputs.changed == 'true'
+        env:
+          SOURCE_SHA: ${{ steps.upstream.outputs.sha }}
         run: |
-          python -m pip install pillow pillow-avif-plugin
-          python scripts/build_artwork_variants.py --source-root upstream --source-commit "${{ steps.upstream.outputs.sha }}"
+          python -m pip install -r requirements.txt
+          python scripts/build_artwork_variants.py --source-root upstream --source-commit "$SOURCE_SHA"
 
       - name: Stage refreshed media
         if: steps.upstream.outputs.changed == 'true'
