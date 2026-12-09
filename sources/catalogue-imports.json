@@ -192,5 +192,9 @@
   "six-star-skins/Morpheus - Elite 2.webp": {
     "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/74bff017962d60be0f711dae8bd97b2e14fbd807/skin/char_4152_morphs_2b.png",
     "sha256": "4d8f0aa31cdabf71cc9c39d82fd4e6dfc5797b114727164ad75c016a287c6bab"
+  },
+  "five-star-skins/Skybox - 探天.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/bc93aa6d49aa4303594c4802c9475b3a696f7ae5/skin/char_4213_skybx_epoque%2362b.png",
+    "sha256": "838cd01d49ac8df3ae860ef1abe627b527fb4f2cf874f1bd5e6edb9600a39dd1"
   }
 }
