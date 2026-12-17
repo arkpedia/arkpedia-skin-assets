@@ -196,5 +196,13 @@
   "five-star-skins/Skybox - 探天.webp": {
     "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/bc93aa6d49aa4303594c4802c9475b3a696f7ae5/skin/char_4213_skybx_epoque%2362b.png",
     "sha256": "838cd01d49ac8df3ae860ef1abe627b527fb4f2cf874f1bd5e6edb9600a39dd1"
+  },
+  "five-star-skins/Meteorite - Summer Flowers FA240.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/133684cc44de840089c078fdaf5bf21cd8cc2731/skin/char_219_meteo_summer%2322b.png",
+    "sha256": "c64d8d978949ae5c733a1a8353743f65a74393642e3c620b062123b8b508a702"
+  },
+  "six-star-skins/Ray - Summer Flowers FA098.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/133684cc44de840089c078fdaf5bf21cd8cc2731/skin/char_4117_ray_summer%2322b.png",
+    "sha256": "21b898901c720a1a694c6950445d563ee2e4b8f25415e906382b74856e80c1af"
   }
 }
