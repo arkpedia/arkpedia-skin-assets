@@ -204,5 +204,17 @@
   "six-star-skins/Ray - Summer Flowers FA098.webp": {
     "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/133684cc44de840089c078fdaf5bf21cd8cc2731/skin/char_4117_ray_summer%2322b.png",
     "sha256": "21b898901c720a1a694c6950445d563ee2e4b8f25415e906382b74856e80c1af"
+  },
+  "five-star-skins/Amiya - Rippling Moonlight.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/fd4766ecf91b80fa61fd85c1ca1f22722a26e336/skin/char_002_amiya_sale%2321b.png",
+    "sha256": "56b73999343b6f08884b09aee313f8d3efc6f05ddcdbd544a7f1464e4d36f509"
+  },
+  "six-star-skins/Ascalon - Upon Pavilions of Jade.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/fd4766ecf91b80fa61fd85c1ca1f22722a26e336/skin/char_4132_ascln_sale%2321b.png",
+    "sha256": "dcbdec66e3e4c238005e311859cbd7de08aed9c603782a016a00cc823c2ce96c"
+  },
+  "six-star-skins/Logos - Under Wings of Shadow.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/fd4766ecf91b80fa61fd85c1ca1f22722a26e336/skin/char_4133_logos_sale%2321b.png",
+    "sha256": "4fa145dc40c82278fb639696d17cedc26787ebfb6dbef21ad1ed67215d704c2f"
   }
 }
