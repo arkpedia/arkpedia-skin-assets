@@ -216,5 +216,117 @@
   "six-star-skins/Logos - Under Wings of Shadow.webp": {
     "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/fd4766ecf91b80fa61fd85c1ca1f22722a26e336/skin/char_4133_logos_sale%2321b.png",
     "sha256": "4fa145dc40c82278fb639696d17cedc26787ebfb6dbef21ad1ed67215d704c2f"
+  },
+  "five-star-skins/Temporary char_508_aguard.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/1ae8d7b2eb7cbcddbe46c0fd4354b0fbcdc6f3eb/skin/char_508_aguard_1b.png",
+    "sha256": "b7cb9db43e7ae4290bf0667dca60d59ad75eb30dd8ee1e9351cf10bdf97494a0"
+  },
+  "three-star-skins/Temporary char_504_rguard.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/1ae8d7b2eb7cbcddbe46c0fd4354b0fbcdc6f3eb/skin/char_504_rguard_1b.png",
+    "sha256": "7b722cc66133165c4c3a0fff4b1bad3f09e35c9a7afb2004f0962c63003cba3b"
+  },
+  "three-star-skins/Temporary char_505_rcast.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/1ae8d7b2eb7cbcddbe46c0fd4354b0fbcdc6f3eb/skin/char_505_rcast_1b.png",
+    "sha256": "fddcc506ea1b1881e8505db3034df57a775705d3420ec4cef0ce2c91a4f5a0f7"
+  },
+  "three-star-skins/Temporary char_506_rmedic.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/1ae8d7b2eb7cbcddbe46c0fd4354b0fbcdc6f3eb/skin/char_506_rmedic_1b.png",
+    "sha256": "f47c3f9363ee5c5e77df6920593b9d9d9a2efa811904093905a5cdf526e0e535"
+  },
+  "three-star-skins/Temporary char_507_rsnipe.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/1ae8d7b2eb7cbcddbe46c0fd4354b0fbcdc6f3eb/skin/char_507_rsnipe_1b.png",
+    "sha256": "54f11d89642a20f31068fa9f3965082baa8254902d2ff3b66b3a83ea94b1d88a"
+  },
+  "five-star-skins/Temporary char_509_acast.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/1ae8d7b2eb7cbcddbe46c0fd4354b0fbcdc6f3eb/skin/char_509_acast_1b.png",
+    "sha256": "86d40dca1ffcef1032ef2d9267ec62529e3b27a6be383d470917bfd2ea73ab63"
+  },
+  "five-star-skins/Temporary char_510_amedic.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/1ae8d7b2eb7cbcddbe46c0fd4354b0fbcdc6f3eb/skin/char_510_amedic_1b.png",
+    "sha256": "8eedcfcea66bc589d5c2b0bb680bfb6bcd76d769857237781e01c1fad94afa04"
+  },
+  "five-star-skins/Temporary char_511_asnipe.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/1ae8d7b2eb7cbcddbe46c0fd4354b0fbcdc6f3eb/skin/char_511_asnipe_1b.png",
+    "sha256": "fdc54ff4cbeac9c66fb48110cb6369769aed9a7e88cf32bd939fbaea995cea70"
+  },
+  "five-star-skins/Temporary char_513_apionr.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/1ae8d7b2eb7cbcddbe46c0fd4354b0fbcdc6f3eb/skin/char_513_apionr_1b.png",
+    "sha256": "b8536f15bb448a8fcd8481fa513c40f5250753f7faedb632e4afbc23c3193ee9"
+  },
+  "three-star-skins/Temporary char_514_rdfend.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/1ae8d7b2eb7cbcddbe46c0fd4354b0fbcdc6f3eb/skin/char_514_rdfend_1b.png",
+    "sha256": "9e353db9d50fd88f797c5c8639d281c1302bc6fb93df03309ee8d62ed22b0765"
+  },
+  "four-star-skins/Temporary char_600_cpione.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/1ae8d7b2eb7cbcddbe46c0fd4354b0fbcdc6f3eb/skin/char_600_cpione_1b.png",
+    "sha256": "4981657435f65cd71561bd80d56bed07bb9a62aa68fc3c0daa43456c3f5d7e70"
+  },
+  "four-star-skins/Temporary char_601_cguard.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/1ae8d7b2eb7cbcddbe46c0fd4354b0fbcdc6f3eb/skin/char_601_cguard_1b.png",
+    "sha256": "9911abbb6ac9d7b6e4aabeea7caba25af2f11b400f7296e78da4dd4fd4429fd3"
+  },
+  "four-star-skins/Temporary char_602_cdfend.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/1ae8d7b2eb7cbcddbe46c0fd4354b0fbcdc6f3eb/skin/char_602_cdfend_1b.png",
+    "sha256": "8886125d331c26bb3c1d81bf3efab2850e6ee594a97be0c4825a96060587ab92"
+  },
+  "four-star-skins/Temporary char_603_csnipe.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/1ae8d7b2eb7cbcddbe46c0fd4354b0fbcdc6f3eb/skin/char_603_csnipe_1b.png",
+    "sha256": "0e6cbf0821f45513d69a18943995d5c6a8e79bd2d1f1d690a95ea673d2819f2f"
+  },
+  "four-star-skins/Temporary char_604_ccast.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/1ae8d7b2eb7cbcddbe46c0fd4354b0fbcdc6f3eb/skin/char_604_ccast_1b.png",
+    "sha256": "26df7b13c99430d2bdfed0d9e8c9356a936378d904470aee33b97393e0002dc2"
+  },
+  "four-star-skins/Temporary char_605_cmedic.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/1ae8d7b2eb7cbcddbe46c0fd4354b0fbcdc6f3eb/skin/char_605_cmedic_1b.png",
+    "sha256": "0913d621186243075ee8b166ddd91bc911a5dac072e35e5f533c68b660b19fa1"
+  },
+  "four-star-skins/Temporary char_606_csuppo.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/1ae8d7b2eb7cbcddbe46c0fd4354b0fbcdc6f3eb/skin/char_606_csuppo_1b.png",
+    "sha256": "a86d2b466692539962946b711500a1d08eb271ef58cb0324da1e6fb0e685fa54"
+  },
+  "four-star-skins/Temporary char_607_cspec.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/1ae8d7b2eb7cbcddbe46c0fd4354b0fbcdc6f3eb/skin/char_607_cspec_1b.png",
+    "sha256": "cbefd0baecf0b7a1406f6f1805014198d9f5d49b698062e77f4028130d7d4b26"
+  },
+  "six-star-skins/Temporary char_608_acpion.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/1ae8d7b2eb7cbcddbe46c0fd4354b0fbcdc6f3eb/skin/char_608_acpion_1b.png",
+    "sha256": "a9060a983e32780c4a723e4c019fafa63542e329af8e65e2b3b40a85b3d2fa6f"
+  },
+  "six-star-skins/Temporary char_609_acguad.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/1ae8d7b2eb7cbcddbe46c0fd4354b0fbcdc6f3eb/skin/char_609_acguad_1b.png",
+    "sha256": "40f982eed911666102d20f6a954a1db3d0865d34af55f421e5496d68ba0d0a73"
+  },
+  "six-star-skins/Temporary char_610_acfend.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/1ae8d7b2eb7cbcddbe46c0fd4354b0fbcdc6f3eb/skin/char_610_acfend_1b.png",
+    "sha256": "651b5a30fdfd3fed0db9966c2441b524c76d564192cc8c84db6b379d7348566a"
+  },
+  "six-star-skins/Temporary char_611_acnipe.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/1ae8d7b2eb7cbcddbe46c0fd4354b0fbcdc6f3eb/skin/char_611_acnipe_1b.png",
+    "sha256": "96dbe9cea083a031d3cab83dd13c044cee2a79db9932e77a7645627f34a6edc4"
+  },
+  "six-star-skins/Temporary char_612_accast.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/1ae8d7b2eb7cbcddbe46c0fd4354b0fbcdc6f3eb/skin/char_612_accast_1b.png",
+    "sha256": "45613f43b1784f7409fa8b4df0eb871ca4e269e4c0350e5f96d39554746f23cc"
+  },
+  "six-star-skins/Temporary char_613_acmedc.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/1ae8d7b2eb7cbcddbe46c0fd4354b0fbcdc6f3eb/skin/char_613_acmedc_1b.png",
+    "sha256": "59e0780b33991a0e95e797d271f1d1c7ac0ce482f6ce6c952f74ff0b80111841"
+  },
+  "six-star-skins/Temporary char_614_acsupo.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/1ae8d7b2eb7cbcddbe46c0fd4354b0fbcdc6f3eb/skin/char_614_acsupo_1b.png",
+    "sha256": "19ba5e070ac03a43b81a0d3bbd901af4eb090a180c600193c2aa01a59487ac6f"
+  },
+  "six-star-skins/Temporary char_615_acspec.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/1ae8d7b2eb7cbcddbe46c0fd4354b0fbcdc6f3eb/skin/char_615_acspec_1b.png",
+    "sha256": "22083c38e01f13c542a502eb65811fa35f41125140be5cc240570c48290d3788"
+  },
+  "four-star-skins/Temporary char_616_pithst.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/1ae8d7b2eb7cbcddbe46c0fd4354b0fbcdc6f3eb/skin/char_616_pithst_1b.png",
+    "sha256": "a86d2b466692539962946b711500a1d08eb271ef58cb0324da1e6fb0e685fa54"
+  },
+  "six-star-skins/Temporary char_617_sharp2.webp": {
+    "url": "https://raw.githubusercontent.com/yuanyan3060/ArknightsGameResource/1ae8d7b2eb7cbcddbe46c0fd4354b0fbcdc6f3eb/skin/char_617_sharp2_1b.png",
+    "sha256": "40f982eed911666102d20f6a954a1db3d0865d34af55f421e5496d68ba0d0a73"
   }
 }
