@@ -6,6 +6,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
@@ -85,6 +86,14 @@ def main() -> None:
         metadata = list(table["charSkins"].values())
 
     def metadata_source(asset: Path) -> str | None:
+        # Temporary recruits can share names and even identical illustrations.
+        # Keep each one's own source ID when rebuilding with or without a skin table.
+        temporary = re.fullmatch(r"Temporary (char_[0-9]+_[a-z0-9]+)", asset.stem)
+        if temporary:
+            relative = f"skin/{temporary[1]}_1b.png"
+            if not (args.source_root / relative).is_file():
+                raise FileNotFoundError(f"Missing temporary recruit artwork: {relative}")
+            return relative
         if not metadata:
             return None
         operator, label = asset.stem.rsplit(" - ", 1)
@@ -148,7 +157,7 @@ def main() -> None:
                 "source": direct_source,
                 "error": None,
                 "nextError": None,
-                "reason": "exact English skin metadata",
+                "reason": "exact character ID" if asset.stem.startswith("Temporary char_") else "exact English skin metadata",
             })
             continue
         width, height, vector = asset_signatures[str(asset)]
